@@ -55,14 +55,19 @@ cd ~/evil-eye
 # Place all .html, .js, and .py files here
 ```
 
-Running the backend
+##Running the backend
+
 ​Run the three components from ~/evil-eye:
 
 ```bash
 bash run
 ```
 
-Running the frontend in browser: localhost:8000/ee.html
+##Running the frontend in browser: 
+
+```text
+localhost:8000/ee.html
+```
 
 (If geolocation in the browser is restricted over plain http://, you can optionally pass coordinates in the query string, e.g. http://127.0.0.1:8000/ee.html?lat=52.0&lon=4.3.)
 ​Troubleshooting
