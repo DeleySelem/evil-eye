@@ -55,7 +55,7 @@ cd ~/evil-eye
 # Place all .html, .js, and .py files here
 ```
 
-##Running the backend
+## Running the backend
 
 ​Run the three components from ~/evil-eye:
 
@@ -63,7 +63,7 @@ cd ~/evil-eye
 bash run
 ```
 
-##Running the frontend in browser: 
+## Running the frontend in browser: 
 
 ```text
 localhost:8000/ee.html
