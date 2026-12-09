@@ -50,9 +50,7 @@ pip install sgp4
 ​Copy all project files (ee.html, config.js, kalman.js, physics.js, data.js, tomography.js, render.js, satserver.py, logger.py) into the same directory in Termux, for example:
 
 ```bash
-mkdir -p ~/evil-eye
-cd ~/evil-eye
-# Place all .html, .js, and .py files here
+git clone https://github.com/deleyselem/evil-eye
 ```
 
 ## Running the backend
