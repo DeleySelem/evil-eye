@@ -8,7 +8,7 @@
 
 | File | Role |
 | :--- | :--- |
-| `ee2.html` | Main UI layout, 3D canvas (`#c3d`), sinogram (`#cSino`), XY Z-slice (`#cSlice`), tactical overlays, and control drawers. |
+| `ee.html` | Main UI layout, 3D canvas (`#c3d`), sinogram (`#cSino`), XY Z-slice (`#cSlice`), tactical overlays, and control drawers. |
 | `config.js` | Global configuration (`CFG`), shared `state`, coordinate/projection helpers, FFT, and Ram-Lak filter. |
 | `kalman.js` | 2D/4D Kalman filters (`KFPhone`, `KFAP`) for phone and access-point tracking. |
 | `physics.js` | Free-space path loss (FSPL), RSSI distance/error estimates, wall attenuation, Fresnel radius, PLE fitting, and LEO slant range. |
